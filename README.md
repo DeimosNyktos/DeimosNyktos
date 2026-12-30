@@ -19,6 +19,7 @@ I care about simple code, no unnecessary dependencies and apps that work offline
 
 - Currently building: **Carnet de Français**
 - Studying: `.html` `.css` `.xml` `.java` `.js` `.sql`
+- Basics: C# (studied, [console games](https://github.com/DeimosNyktos/proyectos-csharp)) · notions of Photoshop and Illustrator
 - Learning: French (A1 → B1)
 - Languages: Català · Español · English
 
@@ -34,7 +35,7 @@ Looking for an **internship in web development** (frontend / full-stack). Open t
 
 ### Carnet de Français
 
-<img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://deimosnyktos.github.io/carnet-de-francais/" alt="Carnet de Français screenshot" width="100%" />
+<img src="https://raw.githubusercontent.com/DeimosNyktos/carnet-de-francais/main/docs/study.png" alt="Carnet de Français screenshot" width="100%" />
 
 Learn French with **spaced repetition** and **CEFR levels (A1–C2)**.
 Interface in Catalan, Spanish and English. Works **offline** and installs as a **PWA**.

@@ -19,6 +19,7 @@ Je tiens au code simple, aux dépendances minimales et aux applis qui fonctionne
 
 - En construction : **Carnet de Français**
 - Études : `.html` `.css` `.xml` `.java` `.js` `.sql`
+- Notions : C# (bases étudiées, [jeux en console](https://github.com/DeimosNyktos/proyectos-csharp)) · Photoshop et Illustrator
 - Apprentissage : français (A1 → B1)
 - Langues : Català · Español · English
 
@@ -34,7 +35,7 @@ Je cherche un **stage en développement web** (frontend / full-stack). J'aimerai
 
 ### Carnet de Français
 
-<img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://deimosnyktos.github.io/carnet-de-francais/" alt="Carnet de Français screenshot" width="100%" />
+<img src="https://raw.githubusercontent.com/DeimosNyktos/carnet-de-francais/main/docs/study.png" alt="Carnet de Français screenshot" width="100%" />
 
 Apprenez le français avec la **répétition espacée** et les **niveaux du CECRL (A1–C2)**.
 Interface en catalan, espagnol et anglais. Fonctionne **hors ligne** et s'installe comme **PWA**.

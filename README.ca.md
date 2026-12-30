@@ -19,6 +19,7 @@ M'importa el codi simple, evitar dependències innecessàries i les apps que fun
 
 - Ara mateix construeixo: **Carnet de Français**
 - Estudio: `.html` `.css` `.xml` `.java` `.js` `.sql`
+- Nocions: C# bàsic (estudiat, [jocs de consola](https://github.com/DeimosNyktos/proyectos-csharp)) · Photoshop i Illustrator
 - Aprenent: francès (A1 → B1)
 - Idiomes: Català · Español · English
 
@@ -34,7 +35,7 @@ Busco **pràctiques en desenvolupament web** (frontend / full-stack). També m'a
 
 ### Carnet de Français
 
-<img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://deimosnyktos.github.io/carnet-de-francais/" alt="Carnet de Français screenshot" width="100%" />
+<img src="https://raw.githubusercontent.com/DeimosNyktos/carnet-de-francais/main/docs/study.png" alt="Carnet de Français screenshot" width="100%" />
 
 Aprèn francès amb **repetició espaiada** i **nivells MCER (A1–C2)**.
 Interfície en català, castellà i anglès. Funciona **sense connexió** i s'instal·la com a **PWA**.
